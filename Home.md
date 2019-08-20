@@ -6,11 +6,11 @@ Exemple d'utilisation d'un script (HideYammerThread)
 
 ![](https://drive.google.com/open?id=18XnUKwfEnX7tS0XVTHobw-aidloP_5Ir)
 
-3. Copier le code (https://bitbucket.org/gflamant/hideyammerthread/src/master/HideYammerThreads.js) dans le nouveau script tampermonkey.
+3. Copier le code (https://github.com/gregoryflamant/tampermonkey-scripts/blob/master/HideYammerThreads.js) dans le nouveau script tampermonkey.
 
 4. Modifier la ligne de configuration @ match pour l'adapter à votre contexte. Remplacer {MyOrganization} par le nom de votre organisation.
 
-// @ match https://www.yammer.com/{MyOrganization}/
+     // @ match https://www.yammer.com/{MyOrganization}/
 
 5. Modifier la variable excludedThreads pour y ajouter les noms de groupe que vous souhaitez exclure.
 
