@@ -1,4 +1,10 @@
-Exemple d'utilisation d'un script (HideYammerThread)
+# Quelle est l'utilité de ces scripts ?
+* **HideYammerThreads** : Il n'est pour le moment pas possible de cacher des publications sur Yammer. Ce script permet de cacher les publications que vous ne souhaitez pas voir apparaître.
+
+* **MoarSecrets** : Déroule automatiquement la liste des secrets d'un Azure KeyVault. Ajoute également un champ de recherche (la recherche n'inclut pas les espaces pour le moment).
+
+
+# Exemple d'utilisation d'un script (HideYammerThread)
 
 1. Télécharger Tampermonkey à l'adresse suivante : https://tampermonkey.net/
 
